@@ -1,11 +1,14 @@
 from __future__ import annotations
 
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
 import pandas as pd
 
+SCRIPT_DIR = Path(__file__).resolve().parents[1] / "timesfm-forecasting" / "scripts"
+sys.path.insert(0, str(SCRIPT_DIR))
 from timesfm_forecasting_csv import load_csv, make_future_dates
 
 
