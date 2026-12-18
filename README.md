@@ -331,3 +331,11 @@ outputs = list(
 print("Multivariate forecast shape:", outputs[0].forecast.shape)   # (3, 24)
 print("Multivariate quantiles shape:", outputs[0].quantiles.shape) # (3, 24, 9)
 ```
+
+
+## My-TimesFM CSV forecasting workflow
+
+For the repository's practical CSV input and TimesFM 2.5 forecast example, see
+[CSV Forecasting Guide](timesfm-forecasting/CSV_FORECASTING_GUIDE.md).
+The guide includes the sample gold-price CSV, one-step command, date-frequency
+handling, output interpretation, and backtesting cautions.
