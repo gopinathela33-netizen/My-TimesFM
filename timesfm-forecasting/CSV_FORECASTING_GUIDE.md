@@ -33,7 +33,7 @@ The first forecast downloads Google's TimesFM 2.5 pretrained checkpoint from Hug
 ## 3. Run a one-step gold-price example
 
 ```bash
-python timesfm-forecasting/scripts/forecast_csv.py data/gold_prices_example.csv \
+python timesfm-forecasting/scripts/timesfm_forecasting_csv.py data/gold_prices_example.csv \
   --date-col Date \
   --value-cols Close \
   --freq B \
@@ -48,7 +48,7 @@ To skip only the optional machine preflight after checking your environment your
 ## 4. Forecast multiple columns
 
 ```bash
-python timesfm-forecasting/scripts/forecast_csv.py data/market.csv \
+python timesfm-forecasting/scripts/timesfm_forecasting_csv.py data/market.csv \
   --date-col Date --value-cols Close,Volume --freq B --horizon 5 \
   --output outputs/market_forecast.csv
 ```
