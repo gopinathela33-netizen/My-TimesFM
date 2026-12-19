@@ -2,7 +2,7 @@ name: Python package build and forecast input tests
 
 on:
   push:
-    branches: [ "master" ]
+    branches: [ "master", "feature/real-world-csv-forecasting" ]
   pull_request:
     branches: [ "master" ]
 
