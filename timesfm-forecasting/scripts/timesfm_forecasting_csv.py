@@ -2,7 +2,7 @@
 """Forecast one or more CSV time series with Google's TimesFM 2.5.
 
 Example:
-  python timesfm-forecasting/scripts/forecast_csv.py data/gold_prices_example.csv \
+  python timesfm-forecasting/scripts/timesfm_forecasting_csv.py data/gold_prices_example.csv \
       --date-col Date --value-cols Close --freq B --horizon 1 \
       --output outputs/gold_next_session.csv
 
