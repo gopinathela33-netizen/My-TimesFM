@@ -97,7 +97,7 @@ class CsvForecastInputTests(unittest.TestCase):
             self.assertEqual(saved.loc[0, "lower_90"], 10.0)
 
     def test_rejects_non_numeric_values(self):
-        path = self.write_csv("Date,Close\\n2026-12-10,10\\n2026-12-11,not-a-number\\n")
+        path = self.write_csv("Date,Close\n2026-12-10,10\n2026-12-11,not-a-number\n")
         with self.assertRaisesRegex(ValueError, "Non-numeric values"):
             load_csv(path, "Date", ["Close"])
 
